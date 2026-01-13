@@ -5,6 +5,8 @@ Asegúrate de que los artículos legales que citan dicen lo que crees que dicen.
 
 No interpreta ni valida jurídicamente. Expone el texto normativo real para revisión humana.
 
+![Vista del resultado de LAWPARANOIA](captura.png)
+
 ---
 
 ## Uso
