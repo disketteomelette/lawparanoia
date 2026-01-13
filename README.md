@@ -7,6 +7,12 @@ No interpreta ni valida jurídicamente. Expone el texto normativo real para revi
 
 ---
 
+## Uso
+
+`python3 lawparanoia.py "DEMANDA.docx"`
+
+Se generará un archivo HTML con los resultados del procesamiento. Es necesario estar conectado a internet en el proceso.
+
 ## Qué hace
 
 - Convierte un **.docx** a HTML conservando estructura básica.
@@ -52,6 +58,8 @@ Lo que este script hace es analizar tu escrito en formato DOCX, asignar el texto
 - Dependencias:
   ```bash
   pip install mammoth beautifulsoup4 lxml
+
+  
 
 
 ## Licencia
